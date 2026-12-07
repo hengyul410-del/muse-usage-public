@@ -1,1 +1,18 @@
-{"additional_tokens_left":"1B","additional_tokens_used_percent":0,"n2_countdown_days":0,"n2_exam_date":"2026-12-06","n2_tasks_note":"考试日：今天 12 月 6 日周日 N2 考试 9:15–12:00，六区 6508，入场截止 08:55。07:00 起床，07:45 打车，08:00 前到松岭路校门步行进校。笔试 9:15–11:00 看表 3 次（9:50/10:20/10:50），听力不用看表。带准考证和身份证原件。","n2_tasks_today":["07:00 起床","07:45 打车出发","08:00 前到松岭路校门，步行进校","08:55 前进场（六区 6508）","N2 考试 9:15–12:00"],"plan":"免费","remaining_percent":7,"reset":"2026-12-06 19:47","updated_at":"2026-12-06 14:25 CST","used_percent":93}
+{
+ "additional_tokens_left": "31B",
+ "additional_tokens_used_percent": 0,
+ "burger_text": "五 15–21 · 六 15–21 · 日 9–15",
+ "course_detail": "2-103 教室",
+ "course_title": "工程结构 16:00–17:50",
+ "deadline_detail": "12月16日(周三) 11:55",
+ "deadline_title": "平法识图小组作业",
+ "plan": "免费",
+ "remaining_percent": 77,
+ "reset": "2026-12-08 15:05 CST",
+ "reset_days_text": "还剩1天",
+ "reset_short": "明天 15:05 重置",
+ "reset_text": "12月8日(周二) 15:05 重置",
+ "updated_at": "2026-12-07 14:46 CST",
+ "updated_short": "12/7 14:46",
+ "used_percent": 23
+}
